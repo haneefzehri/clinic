@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aga Khan University Hospital</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="header-top">
+    <span>Welcome to Aga Khan University Hospital</span>
+    <div class="header-links">
+      <a href="#">Webmail</a>
+      <a href="#">AKU Website</a>
+      <a href="#">Emergency: 021-111-911-911</a>
+    </div>
+  </div>
+  <div class="header-main">
+    <a href="#" class="logo">
+      <div class="logo-icon">AK</div>
+      <div class="logo-text">
+        <strong>Aga Khan University</strong>
+        <span>Hospital Network</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#" class="nav-link active">Hospital</a>
+      <a href="#pakistan" class="nav-link">Pakistan</a>
+      <a href="#africa" class="nav-link">East Africa</a>
+      <a href="#contact" class="btn-contact">Contact Us</a>
+    </nav>
+    <button class="hamburger" onclick="openMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="closeMenu()">✕</button>
+  <a href="#" style="--d:0.1s" onclick="closeMenu()">Hospital</a>
+  <a href="#pakistan" style="--d:0.15s" onclick="closeMenu()">Pakistan</a>
+  <a href="./contcat.html" style="--d:0.25s" onclick="closeMenu()">Contact</a>
+</div>
+
+<section class="hero">
+  <div class="hero-slider">
+    <div class="slide active" id="slide0">
+      <img src="https://hospitals.aku.edu/pakistan/HomepageCarousel/TQC,%20opt.webp" alt="Hospital">
+      <div class="slide-overlay"></div>
+    </div>
+    <div class="slide" id="slide1">
+      <img src="https://hospitals.aku.edu/pakistan/HomepageCarousel/Outreach%20Revised%20banner,%20opt.webp" alt="Doctors">
+      <div class="slide-overlay"></div>
+    </div>
+    <div class="slide" id="slide2">
+      <img src="https://hospitals.aku.edu/pakistan/HomepageCarousel/PBS%20New,%20opt.webp" alt="Medical">
+      <div class="slide-overlay"></div>
+    </div>
+  </div>
+  
+  <div class="slide-dots">
+    <div class="dot active" onclick="goToSlide(0)"></div>
+    <div class="dot" onclick="goToSlide(1)"></div>
+    <div class="dot" onclick="goToSlide(2)"></div>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-number">60+</div><div class="stat-label">Years of Excellence</div></div>
+  <div class="stat-item"><div class="stat-number">700+</div><div class="stat-label">Specialist Physicians</div></div>
+  <div class="stat-item"><div class="stat-number">2</div><div class="stat-label">Countries Served</div></div>
+  <div class="stat-item"><div class="stat-number">1M+</div><div class="stat-label">Patients Annually</div></div>
+</div>
+
+<section class="overview-section">
+  <div class="overview">
+    <div class="overview-text">
+      <span class="section-tag">Our Mission</span>
+      <h2 class="section-title">Healthcare That Transforms Lives</h2>
+      <p>Aga Khan University Hospital is a private, not-for-profit tertiary care hospital providing high-quality patient care, and serving as a site for clinical training for the University's Medical College and School of Nursing.</p>
+      <p>Our hospitals provide services through a network of outreach facilities including medical centres, diagnostic centres, clinical laboratories, and home health care services.</p>
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="feature-icon">🏥</div>
+          <div>
+            <strong>Not-for-Profit Institution</strong>
+            <p>Committed to providing affordable, high-quality care regardless of financial means.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎓</div>
+          <div>
+            <strong>Academic Medical Centre</strong>
+            <p>Training the next generation of healthcare professionals at the highest standards.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🌍</div>
+          <div>
+            <strong>Regional Network</strong>
+            <p>Serving Pakistan and East Africa through an integrated network of facilities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="overview-image">
+      <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=900&q=80" alt="Hospital">
+      <div class="overview-image-badge">
+        <strong>Est. 1975</strong>
+        <span>Karachi, Pakistan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="locations" id="pakistan">
+  <div class="locations-header fade-up">
+    <span class="section-tag">Our Network</span>
+    <h2 class="section-title">World-Class Hospitals</h2>
+    <p>Serving communities across Pakistan and East Africa with compassionate, quality healthcare.</p>
+  </div>
+  <div class="locations-grid" id="africa">
+    <div class="location-card">
+      <div class="location-img-wrap">
+        <img class="location-img" src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=800&q=80" alt="Pakistan Hospital">
+      </div>
+      <div class="location-body">
+        <span class="location-flag">🇵🇰 Pakistan</span>
+        <h3>AKUH Pakistan</h3>
+        <p>Our flagship hospital in Karachi with a full network of women's hospitals, maternity centres, and outreach facilities across Pakistan.</p>
+        <div class="location-links">
+          <a href="#" class="location-link">AKUH Karachi, Main Campus</a>
+          <a href="#" class="location-link">Hospital for Women, Garden</a>
+          <a href="#" class="location-link">Hospital for Women, Karimabad</a>
+          <a href="#" class="location-link">Maternity & Child Care, Hyderabad</a>
+          <a href="#" class="location-link">Outreach – Medical & Diagnostic Centres</a>
+          <a href="#" class="location-link">Outreach – Clinical Laboratories</a>
+          <a href="#" class="location-link">Home Health Services</a>
+        </div>
+      </div>
+    </div>
+    <div class="location-card" style="transition-delay:0.15s">
+      <div class="location-img-wrap">
+        <img class="location-img" src="https://images.unsplash.com/photo-1580281657702-257584239a55?w=800&q=80" alt="Nairobi Hospital">
+      </div>
+      <div class="location-body">
+        <span class="location-flag">🇰🇪 Kenya</span>
+        <h3>AKUH Nairobi</h3>
+        <p>Providing exceptional healthcare services to East Africa through our hospital in Nairobi and an extensive network of outpatient medical centres and laboratories.</p>
+        <div class="location-links">
+          <a href="#" class="location-link">Aga Khan University Hospital, Nairobi</a>
+          <a href="#" class="location-link">Outpatient Medical Centres</a>
+          <a href="#" class="location-link">Laboratories & Collection Centres</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="services-header fade-up">
+    <span class="section-tag">What We Offer</span>
+    <h2 class="section-title">Comprehensive Healthcare Services</h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card"><div class="service-icon">❤️</div><h4>Cardiology</h4><p>Advanced cardiac care and diagnostics</p></div>
+    <div class="service-card" style="transition-delay:0.1s"><div class="service-icon">🧠</div><h4>Neurology</h4><p>Comprehensive neurological treatment</p></div>
+    <div class="service-card" style="transition-delay:0.15s"><div class="service-icon">👁️</div><h4>Ophthalmology</h4><p>Complete eye care services</p></div>
+    <div class="service-card" style="transition-delay:0.2s"><div class="service-icon">🦷</div><h4>Dentistry</h4><p>Full spectrum dental services</p></div>
+    <div class="service-card" style="transition-delay:0.25s"><div class="service-icon">🤰</div><h4>Maternity</h4><p>Expert maternal and newborn care</p></div>
+    <div class="service-card" style="transition-delay:0.3s"><div class="service-icon">🔬</div><h4>Diagnostics</h4><p>State-of-the-art lab services</p></div>
+    <div class="service-card" style="transition-delay:0.35s"><div class="service-icon">🏠</div><h4>Home Health</h4><p>Care delivered to your doorstep</p></div>
+    <div class="service-card" style="transition-delay:0.4s"><div class="service-icon">🚑</div><h4>Emergency</h4><p>24/7 emergency and trauma care</p></div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="gallery-header fade-up">
+    <span class="section-tag">Our Facilities</span>
+    <h2 class="section-title">World-Class Infrastructure</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80" alt="Main Building">
+      <div class="gallery-overlay"><span>Main Campus, Karachi</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80" alt="ICU">
+      <div class="gallery-overlay"><span>Intensive Care Unit</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&q=80" alt="Surgery">
+      <div class="gallery-overlay"><span>Surgical Theatre</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=600&q=80" alt="Lab">
+      <div class="gallery-overlay"><span>Clinical Laboratory</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600&q=80" alt="Doctor">
+      <div class="gallery-overlay"><span>Specialist Consultation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <span class="section-tag">Get In Touch</span>
+  <h2>Your Health Is Our Priority</h2>
+  <p>Reach out to schedule an appointment or find a specialist at any of our hospital locations.</p>
+  <div class="cta-actions">
+    <a href="#" class="btn-gold">Book Appointment</a>
+    <a href="#" class="btn-white-outline">Find a Doctor</a>
+    <a href="#" class="btn-white-outline">Contact Us</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-icon">AK</div>
+        <div class="logo-text">
+          <strong>Aga Khan University Hospital</strong>
+          <span>A Not-for-Profit Institution</span>
+        </div>
+      </div>
+      <p>Providing high-quality healthcare in Pakistan and East Africa, serving as the principal site for clinical training for Aga Khan University's Medical Colleges.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Pakistan</h5>
+      <a href="#">AKUH Karachi</a>
+      <a href="#">Women's Hospital, Garden</a>
+      <a href="#">Women's Hospital, Karimabad</a>
+      <a href="#">Hyderabad Centre</a>
+      <a href="#">Clinical Labs</a>
+    </div>
+    <div class="footer-col">
+      <h5>East Africa</h5>
+      <a href="#">AKUH Nairobi</a>
+      <a href="#">Outpatient Centres</a>
+      <a href="#">Laboratories</a>
+    </div>
+    <div class="footer-col">
+      <h5>Information</h5>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Webmail</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Copyright</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© The Aga Khan University Hospital. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="#">Copyright</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+ <script src="./script.js"></script>
+
+
+
+</body>
+</html>
